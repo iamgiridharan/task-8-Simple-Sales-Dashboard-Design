@@ -1,0 +1,7 @@
+TASK 8: Simple Sales Dashboard Design:
+
+
+- Sales peaked in January and showed fluctuations throughout the year, with noticeable drops during mid-year months.
+- The Office Supplies category holds the largest share of total sales, while Technology accounts for the smallest portion.
+- The West Coast region generated the highest sales, outperforming the East Coast, Midwest, and South regions.
+- The Midwest and East Coast regions showed similar sales volumes, whereas the South region lagged behind.
